@@ -1,0 +1,6 @@
+__pycache__/
+*.ipynb_checkpoints/
+outputs/*/*.csv
+outputs/*/top_n_resumes/
+.venv
+.venv/
